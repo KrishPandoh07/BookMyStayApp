@@ -1,0 +1,8 @@
+package usecase2;
+
+public class DoubleRoom extends Room {
+
+    public DoubleRoom() {
+        super(2, 350, 3500);
+    }
+}
