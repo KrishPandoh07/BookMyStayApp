@@ -44,6 +44,10 @@ public class RoomInventory {
         roomAvailability.put(roomType, count);
     }
 
+    public Map<String, Integer> getAllAvailability() {
+    return roomAvailability;
+}
+
     /**
      * Display full inventory
      */
